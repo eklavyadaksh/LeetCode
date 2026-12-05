@@ -10,11 +10,6 @@ public:
  if (idx == nums.size() || target < 0)
     return;
 
-        if (idx == nums.size() && target==0) {
-            ans.push_back(temp);
-            return;
-        }
-
         temp.push_back(nums[idx]);
         target-=nums[idx];
         solve(idx, nums, temp, ans,target);
