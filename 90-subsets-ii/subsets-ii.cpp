@@ -3,11 +3,7 @@ public:
 void solve(int idx, vector<int>& nums,
                vector<int>& temp,
            vector<vector<int>>& ans) {
-                
-                if(idx==nums.size()){
-                    ans.push_back(temp);
-                    return;
-                }
+              
                 ans.push_back(temp);
                 for(int i=idx;i<nums.size();i++){
                     if(i>idx && nums[i]==nums[i-1])continue;
